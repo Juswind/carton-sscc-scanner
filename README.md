@@ -50,8 +50,8 @@ As a **Senior Business Analyst**, I designed and built **Carton SSCC Scanner** t
 ## Tech Stack
 
 * **Platform & UI:** Android (Kotlin / Jetpack Compose / Material Design)
-* ** Barcode Engine:** Android CameraX + Google ML Kit Barcode Scanning (GS1-128 / Code-128)
-* ** Data & Integration:** Structured UTF-8 XML (<CartonScan>), HTTP POST Webhook, Android Share Intent
+* **Barcode Engine:** Android CameraX + Google ML Kit Barcode Scanning (GS1-128 / Code-128)
+* **Data & Integration:** Structured UTF-8 XML (<CartonScan>), HTTP POST Webhook, Android Share Intent
 * **Prototyping & Development:** Google AI Studio 
 
 ---
@@ -63,4 +63,3 @@ Portfolio: (https://juswind.github.io/)
 LinkedIn: (https://www.linkedin.com/in/andrews-rajkumar/)
 
 YouTube: (https://www.youtube.com/@AndrewsRajkumarEDI)
----
