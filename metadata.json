@@ -1,0 +1,8 @@
+{
+  "name": "Barcode Scanner",
+  "description": "Warehouse handheld barcode scanner replacement for carton SSCC intake with ML Kit GS1-128 scanning, XML payload transmission via Android Intent, clipboard, and webhook POST.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
