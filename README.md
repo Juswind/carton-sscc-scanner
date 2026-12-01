@@ -33,3 +33,14 @@ As a **Senior Business Analyst**, I designed and built **Carton SSCC Scanner** t
     <ScanTimestamp>2026-12-01T11:01:51</ScanTimestamp>
     <Condition>Normal</Condition>
 </CartonScan>
+
+
+
+
+---
+
+## Tech Stack
+
+* **Language & UI:** Kotlin, Jetpack Compose (Android)
+* **Multimodal AI Engine:** Google AI Studio / Gemini Multimodal API (Structured JSON Outputs)
+* **Domain Focus:** Container Yard QA, Freight Forwarding Operations, Cargo Loss Prevention
