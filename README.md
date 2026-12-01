@@ -24,8 +24,7 @@ As a **Senior Business Analyst**, I designed and built **Carton SSCC Scanner** t
 ---
 
 ## Sample Output Payload (`<CartonScan>` XML)
-
-```xml
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <CartonScan>
     <PONumber>Test PO 0001</PONumber>
@@ -34,13 +33,34 @@ As a **Senior Business Analyst**, I designed and built **Carton SSCC Scanner** t
     <Condition>Normal</Condition>
 </CartonScan>
 
+```
+---
 
+## App Walkthrough & Screenshots
+
+| Screen | Description |
+| :--- | :--- | 
+| **1. Intake Home Screen (screenshots/1-home-screen.jpg)** | Operator enters the PO/Reference Number, triggers the barcode scanner, and selects carton condition (Normal / Damaged). |
+| **2. Scan Confirmation (screenshots/2-scan-confirmation.jpg)** | Instant visual confirmation displaying the captured SSCC number and local scan timestamp. |
+| **3. Live XML Preview (screenshots/3-xml-preview.jpg)** | Displays populated intake fields alongside the real-time <CartonScan> XML payload. | 
+| **4. Multi-Channel Transmission (screenshots/4-share-xml.jpg)** | Native Android Share Intent (Teams, Gmail, Drive, WhatsApp), clipboard copy, or HTTP POST webhook dispatch. | 
+| **5. Batch Reset (Next) (screenshots/5-next-carton.png)** | Confirms "Ready for next carton" while preserving the active PO Number for continuous batch intake. | 
 
 
 ---
-
 ## Tech Stack
 
-* **Language & UI:** Kotlin, Jetpack Compose (Android)
-* **Multimodal AI Engine:** Google AI Studio / Gemini Multimodal API (Structured JSON Outputs)
-* **Domain Focus:** Container Yard QA, Freight Forwarding Operations, Cargo Loss Prevention
+* **Platform & UI: Android (Kotlin / Jetpack Compose / Material Design)
+* **Barcode Engine: Android CameraX + Google ML Kit Barcode Scanning (GS1-128 / Code-128)
+* **Data & Integration: Structured UTF-8 XML (<CartonScan>), HTTP POST Webhook, Android Share Intent
+* **Prototyping & Development: Google AI Studio
+
+---
+## About the Author
+Andrews Rajkumar — Senior Business Analyst | Supply Chain, ERP & TMS Workflows | CargoWise Certified Professional (CCP)
+
+Portfolio: (https://juswind.github.io/)
+
+LinkedIn: (https://www.linkedin.com/in/andrews-rajkumar/)
+
+YouTube: (https://www.youtube.com/@AndrewsRajkumarEDI)
